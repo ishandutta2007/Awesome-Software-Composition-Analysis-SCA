@@ -110,6 +110,19 @@ This list is curated for informational purposes only. Inclusion does not imply e
 
 ---
 
+## Support ❤️
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository to show your support
+- 🍴 **Forking** it for your own customizations
+- 📢 **Sharing** it with your team and network
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to help maintain this project
+
+Thank you for being part of the SCA community! Together we make software supply chains more secure.
+
+---
+
 ## Star History
 
 [![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Software-Composition-Analysis-SCA&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Software-Composition-Analysis-SCA&type=date&legend=top-left)
