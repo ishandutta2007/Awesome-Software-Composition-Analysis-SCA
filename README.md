@@ -59,7 +59,7 @@ The **Software Composition Analysis (SCA)** market is estimated at **$3.5–4.2B
 
 ## Open-Source GitHub Projects 🛠️
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Trivy (Aqua Security)](https://github.com/aquasecurity/trivy)** [![GitHub Repo stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers) | 23,000+ | Fast, comprehensive open-source security scanner detecting vulnerabilities, license issues, and generating SBOMs across lockfiles, containers, binaries, and Git repos. |
 | **[Renovate (renovatebot/renovate)](https://github.com/renovatebot/renovate)** [![GitHub Repo stars](https://img.shields.io/github/stars/renovatebot/renovate?style=social&color=white)](https://github.com/renovatebot/renovate/stargazers) | 16,000+ | Leading open-source automated dependency update bot supporting 90+ package managers with smart grouping, automerge rules, and lockfile maintenance. |
